@@ -53,7 +53,7 @@ button {
   justify-content: center;
   align-items: center;
   border-radius: 5px;
-  height: 50vh;
+  height: 70vh;
   width: 60vw;
   min-width: 30vw;
   gap: 20px;
@@ -62,7 +62,7 @@ button {
 }
 
 .answer-btn {
-  width: clamp(200px, 50vw, 450px);
+  width: clamp(150px, 40vw, 450px); 
   height: 10vh;
   border-radius: 5px;
   border: 2px solid grey;
@@ -163,13 +163,30 @@ button {
 }
 
 #question {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
   border-radius: 5px;
-  border: none;
-  background-color: #0000FF;
+  border:2px solid lightblue;
   color: aliceblue;
   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
   font-size: var(--text-quiz-size);
-  width: clamp(150px, 50vw, 300px);
-  height: clamp(150px, 50vw, 300px);
+  width: clamp(200px, 50vw, 600px);
+  height: 1500vh;
   margin: 30px;
+    position: relative;
+}
+.timer{
+
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90px;
+  height: 90px  ;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: white;
+  color: black;
 }

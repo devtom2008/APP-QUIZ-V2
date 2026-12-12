@@ -12,11 +12,12 @@ function ScorePage() {
     const finalScore = location.state?.score ?? 0;
     const [displayedScore, setDisplayedScore] = useState(0);
 
+    /*pour l'animation du cercle de progression dans la page reservee au score*/
     useEffect(() => {
-        const duration = 300; // Durée : 1,5 seconde
+        const duration = 200; // Durée : 0,2 seconde
         let animationFrame: number;
         let startTime: number | null = null;
-        const animate = (currentTime: number) => {
+        const animate = (currentTime: number) => {/**currentTime c'est le temps cournant apres le debut du lancement de de l'affichage  du score*/
             if (startTime === null) {
                 startTime = currentTime;
             }

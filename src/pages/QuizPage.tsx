@@ -7,7 +7,7 @@ import QuitBtn from "../components/QuitBtn"
 import QuestionSection from "../components/QuestionSection"
 import "../App.css"
 
-let questionAnswer = [
+const questionAnswer = [
     {
         category: "Culture generale",
         Difficulty: "easy",
@@ -57,12 +57,9 @@ function Quiz() {
         [hasChosen, setHasChosen] = useState(false),
         [score, setScore] = useState(0),
         [selectAnswer, setSelectAnswer] = useState<string | null>(null),
-        navigate = useNavigate(),
-        effect = useEffect(() => {
-            console.log(score);
-        }, [score])
+        navigate = useNavigate()
 
-    let currentQuestionAnswer = questionAnswer[currentIndex]
+    const currentQuestionAnswer = questionAnswer[currentIndex]
 
 
     const correctAnswer = currentQuestionAnswer.correctAnswer
@@ -102,19 +99,19 @@ function Quiz() {
             setScore(score + 1)
             console.log("Bonne reponse")
             console.log(answer);
-            effect
+            
             console.log(hasChosen);
         } else {
             console.log("Mauvaise reponse")
             console.log(score);
-            effect
+            
             console.log(answer);
             console.log(hasChosen);
         }
 
 
     }
-    let answerBtn = currentQuestionAnswer.answers.map(answer => {
+    const answerBtn = currentQuestionAnswer.answers.map(answer => {
         return (
             <AnswerBtn key={answer} answer={answer} onclick={() => makeChoice(answer)}
                 incorrect={selectAnswer === answer}
